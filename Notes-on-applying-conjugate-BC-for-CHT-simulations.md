@@ -5,3 +5,5 @@ For conjugate heat transfer problems, we already know that this can be done by e
 This can be done through an Overture object--BoundaryData, defined in Overture/op/src/BoundaryData.h. This class is the actual object that holds the forcing array, and this time, we need to call its getVariableCoefficientBoundaryConditionArray method, which will return an array of dimension 4, say varCoeff. Then varCoeff(X,Y,Z,0)=a, varCoeff(X,Y,Z,1)=b, with the forcing array g, we can apply the Robin BC for CHT.
 
 TODO test this!
+
+We probably need to explicit add setVariableCoefficientOption in insBC.C??
